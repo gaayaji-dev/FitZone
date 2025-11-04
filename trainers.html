@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FitZone — Trainers</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assetsstyle.css">
+</head>
+<body>
+  <!-- NAV -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-orange" href="index.html">
+        <span class="text-warning"></span> FitZone Studio
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active fw-bold text-warning" href="trainers.html">Trainers</a></li>
+          <li class="nav-item"><a class="nav-link" href="schedule.html">Schedule</a></li>
+          <li class="nav-item"><a class="nav-link" href="register.html">Register</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main class="container py-5">
+   <section class="py-5 bg-light">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h1 class="fw-bold text-dark">Meet Our Trainers</h1>
+        <p class="text-muted">Our certified professionals will guide you through every step of your fitness journey.</p>
+      </div>
+
+    <div class="row g-4 fade-in">
+      <div class="col-md-4">
+        <div class="card trainer-card">
+          <img src="https://i.pinimg.com/1200x/18/2b/a0/182ba0fdd36cb012fd1e5b14133bf29b.jpg" class="card-img-top trainer-img" alt="Alex Morgan">
+          <div class="card-body">
+            <h5 class="card-title">Premah</h5>
+            <p class="card-text text-muted small">Yoga & Mobility Specialist 6 years experience • Certified RYT-200</p>
+            <button class="btn btn-light-outline" data-bs-toggle="modal" data-bs-target="#modal1">View profile</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card trainer-card">
+          <img src="https://i.pinimg.com/1200x/27/e2/3e/27e23edb4ceb73e743114bd9296e665c.jpg" class="card-img-top trainer-img" alt="Sophia Tan">
+          <div class="card-body">
+            <h5 class="card-title">Lily</h5>
+            <p class="card-text text-muted small">Group Fitness & Zumba Instructor 4 years experience • Energetic & Fun</p>
+            <button class="btn btn-light-outline" data-bs-toggle="modal" data-bs-target="#modal2">View profile</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card trainer-card">
+          <img src="https://i.pinimg.com/1200x/25/e5/79/25e57974528307d6847b335449f9046f.jpg" class="card-img-top trainer-img" alt="Rahul Devi">
+          <div class="card-body">
+            <h5 class="card-title">Arjun Reddy</h5>
+            <p class="card-text text-muted small">Strength & Conditioning Coach 8 years experience • Focus on Results.</p>
+            <button class="btn btn-light-outline" data-bs-toggle="modal" data-bs-target="#modal3">View profile</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Trainer Modals -->
+    <div class="modal fade" id="modal1" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Premah</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <p>Premah focuses on mobility, balance and restorative practices to support training</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="modal2" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Lily</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <p>Lily leads energetic group classes with focus on cardio, coordination and fun.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="modal3" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Arjun Reddy</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <p>Arjun Reddy 8 years of experience helping clients build strength, endurance, and reach their fitness goals safely and effectively.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+      <p class="text-center text-muted mt-5 small">Trainer photos are from Unsplash (royalty-free).</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-white text-center py-3">
+    © <span id="year"></span> FitZone Studio | Designed for PBA Assignment
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
